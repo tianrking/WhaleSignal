@@ -1,0 +1,7 @@
+web3
+eth-utils
+httpx
+loguru
+pydantic
+aiosqlite
+python-dotenv
