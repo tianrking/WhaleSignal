@@ -1,7 +1,7 @@
-web3
-eth-utils
-httpx
-loguru
-pydantic
-aiosqlite
-python-dotenv
+web3==7.15.0
+eth-utils==6.0.0
+httpx==0.28.1
+loguru==0.7.3
+pydantic==2.13.1
+aiosqlite==0.22.1
+python-dotenv==1.2.2

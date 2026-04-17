@@ -1,0 +1,11 @@
+services:
+  whalesignal:
+    build: .
+    container_name: whalesignal
+    restart: unless-stopped
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./data:/app/data
+      - ./.env:/app/.env:ro
+    env_file:
+      - .env

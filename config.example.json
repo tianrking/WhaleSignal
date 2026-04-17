@@ -2,10 +2,11 @@
   "system": {
     "log_level": "info",
     "database_path": "./data/whale_monitor.db",
-    "demo_mode": false
+    "demo_mode": false,
+    "metrics_interval_blocks": 50
   },
   "rpc": {
-    "priority_url": "https://eth-mainnet.g.alchemy.com/v2/your_key",
+    "priority_url": "https://eth-mainnet.g.alchemy.com/v2/YOUR_API_KEY",
     "public_pool": [
       "https://eth.drpc.org",
       "https://ethereum-rpc.publicnode.com"
@@ -17,23 +18,20 @@
   },
   "monitoring": {
     "scan_interval_ms": 10000,
-    "eth": {
-      "symbol": "ETH",
-      "address": "0x0000000000000000000000000000000000000000",
-      "threshold": 0.5,
-      "whales": [
-        { "address": "0xab5801a7d398351b8be11c439e05c5b3259aec9b", "label": "Vitalik Buterin (ETH Whale)" }
-      ]
-    },
-    "tokens": [
+    "assets": [
       {
-        "symbol": "RAVE",
-        "address": "0x17205fab260a7a6383a81452ce6315a39370db97",
-        "threshold": 1000,
+        "symbol": "ETH",
+        "address": "ETH",
+        "threshold": 0.5,
         "whales": [
-          { "address": "0x9831156F1a6E506Fca41503590b42F07c2e80f54", "label": "RAVE Top Holder #1" },
-          { "address": "0x6020656d1EF182173E45D4Fc375BDD5a48c674B0", "label": "RAVE Top Holder #2" }
+          { "address": "0xab5801a7d398351b8be11c439e05c5b3259aec9b", "label": "Vitalik Buterin" }
         ]
+      },
+      {
+        "symbol": "USDT",
+        "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+        "threshold": 50000,
+        "whales": []
       }
     ]
   }
